@@ -74,14 +74,13 @@ that does not match is discarded.
 
 ## Translation status
 
-- About **68,000** lines are translated so far: menus, items, skills, quests and
+- About **73,500** lines are translated: menus, items, skills, quests, tutorials and
   dialogue.
-- More lines are being added, in particular recent dialogue and tutorial text.
 - The translation is made with a **local AI model** and then checked automatically.
   Lines whose formatting tags (colors, placeholders) do not survive translation are
-  rejected.
+  rejected rather than shipped broken.
 - Some text is still in Japanese:
-  - lines the checks rejected;
+  - around 350 lines the checks rejected, mostly very long ones;
   - a few interface elements that are stored somewhere else in the game.
 
 Found something still in Japanese, or a bad translation? Open an
